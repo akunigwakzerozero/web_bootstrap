@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download · Bootstrap v5.3</title>
+  <meta name="description"
+    content="Download Bootstrap untuk mendapatkan CSS dan JavaScript yang sudah dikompilasi, starter kit, atau kode sumber siap pakai." />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 118 94'%3E%3Cpath fill='%23712cf9' d='M24.509 0c-6.733 0-11.715 5.893-11.492 12.284.214 6.14-.064 14.092-2.066 20.577C8.943 39.365 5.547 43.485 0 44.014v5.972c5.547.529 8.943 4.649 10.951 11.153 2.002 6.485 2.28 14.437 2.066 20.577C12.794 88.106 17.776 94 24.51 94H93.5c6.733 0 11.714-5.893 11.491-12.284-.214-6.14.064-14.092 2.066-20.577 2.009-6.504 5.396-10.624 10.943-11.153v-5.972c-5.547-.529-8.934-4.649-10.943-11.153-2.002-6.484-2.28-14.437-2.066-20.577C105.214 5.894 100.233 0 93.5 0H24.508zM80 57.863C80 66.663 73.436 72 62.543 72H44a2 2 0 01-2-2V24a2 2 0 012-2h18.437c9.083 0 15.044 4.92 15.044 12.474 0 5.302-4.01 10.049-9.119 10.88v.277C75.317 46.394 80 51.21 80 57.863zM60.521 28.34H49.948v14.934h8.905c6.884 0 10.68-2.772 10.68-7.727 0-4.643-3.264-7.207-9.012-7.207zM49.948 49.2v16.458H60.91c7.167 0 10.964-2.876 10.964-8.281 0-5.406-3.903-8.178-11.425-8.178H49.948z'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <!-- Top Navbar -->
+  <header class="bd-navbar">
+    <nav class="container nav-inner" aria-label="Main navigation">
+      <div class="nav-left">
+        <a class="brand" href="#" aria-label="Bootstrap">
+          <svg xmlns="http://www.w3.org/2000/svg" width="36" height="30" class="brand-logo" viewBox="0 0 118 94"
+            role="img">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M24.509 0c-6.733 0-11.715 5.893-11.492 12.284.214 6.14-.064 14.092-2.066 20.577C8.943 39.365 5.547 43.485 0 44.014v5.972c5.547.529 8.943 4.649 10.951 11.153 2.002 6.485 2.28 14.437 2.066 20.577C12.794 88.106 17.776 94 24.51 94H93.5c6.733 0 11.714-5.893 11.491-12.284-.214-6.14.064-14.092 2.066-20.577 2.009-6.504 5.396-10.624 10.943-11.153v-5.972c-5.547-.529-8.934-4.649-10.943-11.153-2.002-6.484-2.28-14.437-2.066-20.577C105.214 5.894 100.233 0 93.5 0H24.508zM80 57.863C80 66.663 73.436 72 62.543 72H44a2 2 0 01-2-2V24a2 2 0 012-2h18.437c9.083 0 15.044 4.92 15.044 12.474 0 5.302-4.01 10.049-9.119 10.88v.277C75.317 46.394 80 51.21 80 57.863zM60.521 28.34H49.948v14.934h8.905c6.884 0 10.68-2.772 10.68-7.727 0-4.643-3.264-7.207-9.012-7.207zM49.948 49.2v16.458H60.91c7.167 0 10.964-2.876 10.964-8.281 0-5.406-3.903-8.178-11.425-8.178H49.948z"
+              fill="currentColor"></path>
+          </svg>
+          <span class="brand-name">Bootstrap</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#compiled">Download</a></li>
+          <li><a href="#starter">Starter Kit</a></li>
+          <li><a href="#cdn">CDN</a></li>
+          <li><a href="#contents">Isi Paket</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-right">
+        <span class="version-pill">v5.3.3</span>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Ganti tema tampilan"
+          title="Ganti Tema (Light / Dark)">
+          <svg id="iconSun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor"
+            viewBox="0 0 16 16">
+            <path
+              d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708" />
+          </svg>
+          <svg id="iconMoon" class="hidden" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+            fill="currentColor" viewBox="0 0 16 16">
+            <path
+              d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="container main-layout">
+    <!-- Left Sidebar (Docs-style navigation) -->
+    <aside class="bd-sidebar" aria-label="Sidebar navigation">
+      <div class="sidebar-group">
+        <div class="sidebar-heading">Getting started</div>
+        <ul class="sidebar-list">
+          <li><a href="#top">Introduction</a></li>
+          <li><a href="#compiled" class="active">Download</a></li>
+          <li><a href="#contents">Contents</a></li>
+          <li><a href="#cdn">CDN via jsDelivr</a></li>
+          <li><a href="#packages">Package managers</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-group">
+        <div class="sidebar-heading">Paket Zip Tersedia</div>
+        <ul class="sidebar-list">
+          <li><a href="downloads/bootstrap.zip" download>bootstrap.zip</a></li>
+          <li><a href="downloads/bootstrap-5.3.3-dist.zip" download>bootstrap-5.3.3-dist.zip</a></li>
+          <li><a href="downloads/bootstrap-starter-kit.zip" download>bootstrap-starter-kit.zip</a></li>
+          <li><a href="downloads/bootstrap-5.3.3-src.zip" download>bootstrap-5.3.3-src.zip</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="bd-main" id="top">
+      <div class="hero-header">
+        <div class="badge-row">
+          <span class="docs-badge">Getting started</span>
+          <span class="vercel-badge">Siap Deploy Vercel</span>
+        </div>
+        <h1>Download</h1>
+        <p class="lead">
+          Download Bootstrap untuk mendapatkan file CSS dan JavaScript yang sudah dikompilasi, starter kit siap pakai,
+          atau kode sumber untuk proyek web Anda.
+        </p>
+      </div>
+
+      <!-- Custom User Bootstrap ZIP -->
+      <section id="my-bootstrap" class="download-section">
+        <h2>Bootstrap ZIP Anda</h2>
+        <p>
+          Paket <strong>bootstrap.zip</strong> milik Anda yang siap langsung diunduh oleh pengunjung website.
+        </p>
+
+        <div class="featured-card">
+          <div class="featured-card-body">
+            <div class="featured-info">
+              <div class="file-chip">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                  <path
+                    d="M6.5 7.5a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v.938l.4 1.599a1 1 0 0 1-.416 1.074l-.93.62a1 1 0 0 1-1.109 0l-.93-.62a1 1 0 0 1-.415-1.074l.4-1.599zm2 0h-1v.938a1 1 0 0 1-.03.243l-.4 1.598.93.62.93-.62-.4-1.598a1 1 0 0 1-.03-.243z" />
+                  <path
+                    d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm5.5-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H9v1H8v1h1v1H8v1h1v1H7.5V5h-1V4h1V3h-1V2h1z" />
+                </svg>
+                <span>bootstrap.zip</span>
+              </div>
+              <h3>Bootstrap 5</h3>
+              <p>Berisi <code>css/bootstrap.min.css</code>, <code>js/bootstrap.bundle.min.js</code>, grid, utilities,
+                dan source maps lengkap.</p>
+              <div class="meta-tags">
+                <span>Format: <strong>.ZIP</strong></span>
+                <span id="customZipSize">Ukuran: <strong>1.25 MB</strong></span>
+              </div>
+            </div>
+            <div class="featured-action">
+              <a href="downloads/bootstrap.zip" download="bootstrap.zip" class="btn-primary-bd download-trigger"
+                data-filename="bootstrap.zip">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                  <path
+                    d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5" />
+                  <path
+                    d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z" />
+                </svg>
+                Download bootstrap.zip
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Primary Download Card: Compiled CSS and JS -->
+      <section id="compiled" class="download-section">
+        <h2>Compiled CSS and JS</h2>
+        <p>
+          Unduh kode siap pakai untuk <strong>Bootstrap v5.3.3</strong> agar langsung bisa dipasang ke proyek apa pun,
+          termasuk versi terkompilasi dan minified dari CSS bundles serta plugin JavaScript.
+        </p>
+
+        <div class="featured-card">
+          <div class="featured-card-body">
+            <div class="featured-info">
+              <div class="file-chip">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                  <path
+                    d="M6.5 7.5a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v.938l.4 1.599a1 1 0 0 1-.416 1.074l-.93.62a1 1 0 0 1-1.109 0l-.93-.62a1 1 0 0 1-.415-1.074l.4-1.599zm2 0h-1v.938a1 1 0 0 1-.03.243l-.4 1.598.93.62.93-.62-.4-1.598a1 1 0 0 1-.03-.243z" />
+                  <path
+                    d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm5.5-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H9v1H8v1h1v1H8v1h1v1H7.5V5h-1V4h1V3h-1V2h1z" />
+                </svg>
+                <span>bootstrap-5.3.3-dist.zip</span>
+              </div>
+              <h3>Bootstrap Compiled Bundle</h3>
+              <p>Berisi <code>css/bootstrap.min.css</code>, <code>js/bootstrap.bundle.min.js</code>, grid, utilities,
+                dan source maps lengkap.</p>
+              <div class="meta-tags">
+                <span>Versi: <strong>5.3.3</strong></span>
+                <span>Format: <strong>.ZIP</strong></span>
+                <span id="distSize">Ukuran: <strong>Siap unduh</strong></span>
+              </div>
+            </div>
+            <div class="featured-action">
+              <a href="downloads/bootstrap-5.3.3-dist.zip" download="bootstrap-5.3.3-dist.zip"
+                class="btn-primary-bd download-trigger" data-filename="bootstrap-5.3.3-dist.zip">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                  <path
+                    d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5" />
+                  <path
+                    d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z" />
+                </svg>
+                Download
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Secondary Cards Grid -->
+      <section id="starter" class="download-section">
+        <h2>Paket Lainnya</h2>
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-header-row">
+              <h3>Starter Kit</h3>
+              <span class="tag-pill">Populer</span>
+            </div>
+            <p>
+              Template HTML5 lengkap yang sudah terhubung dengan Bootstrap CSS & JS, cocok untuk langsung mulai coding
+              website baru.
+            </p>
+            <div class="card-footer">
+              <code>bootstrap-starter-kit.zip</code>
+              <a href="downloads/bootstrap-starter-kit.zip" download="bootstrap-starter-kit.zip"
+                class="btn-outline-bd download-trigger" data-filename="bootstrap-starter-kit.zip">
+                Download Starter
+              </a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header-row">
+              <h3>Source files</h3>
+              <span class="tag-pill">SCSS + JS</span>
+            </div>
+            <p>
+              Kompilasi Bootstrap dengan asset pipeline Anda sendiri menggunakan file sumber SCSS, variabel kustom, dan
+              modul JS.
+            </p>
+            <div class="card-footer">
+              <code>bootstrap-5.3.3-src.zip</code>
+              <a href="downloads/bootstrap-5.3.3-src.zip" download="bootstrap-5.3.3-src.zip"
+                class="btn-outline-bd download-trigger" data-filename="bootstrap-5.3.3-src.zip">
+                Download source
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- File Structure Preview -->
+      <section id="contents" class="download-section">
+        <h2>Isi Paket ZIP</h2>
+        <p>Setelah Anda mengunduh dan mengekstrak <code>bootstrap-5.3.3-dist.zip</code>, Anda akan melihat struktur
+          folder berikut:</p>
+        <div class="code-box">
+          <div class="code-box-header">
+            <span>Struktur direktori</span>
+          </div>
+          <pre><code>bootstrap-5.3.3-dist/
+├── css/
+│   ├── bootstrap.css
+│   ├── bootstrap.min.css
+│   ├── bootstrap-grid.min.css
+│   └── bootstrap-utilities.min.css
+└── js/
+    ├── bootstrap.js
+    ├── bootstrap.min.js
+    ├── bootstrap.bundle.js
+    └── bootstrap.bundle.min.js</code></pre>
+        </div>
+      </section>
+
+      <!-- CDN via jsDelivr -->
+      <section id="cdn" class="download-section">
+        <h2>CDN via jsDelivr</h2>
+        <p>Lewati proses download jika ingin langsung menautkan versi cache CSS dan JS terkompilasi ke proyek Anda.</p>
+
+        <div class="code-box">
+          <div class="code-box-header">
+            <span>HTML (CSS &amp; JS Bundle)</span>
+            <button class="copy-btn" type="button" data-copy-target="cdnCode">Copy</button>
+          </div>
+          <pre><code id="cdnCode">&lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous"&gt;
+&lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"&gt;&lt;/script&gt;</code></pre>
+        </div>
+      </section>
+
+      <!-- Package Managers -->
+      <section id="packages" class="download-section">
+        <h2>Package managers</h2>
+        <p>Tarik file sumber Bootstrap ke hampir semua proyek dengan package manager favorit Anda.</p>
+
+        <div class="pm-list">
+          <div class="code-box">
+            <div class="code-box-header">
+              <span>npm</span>
+              <button class="copy-btn" type="button" data-copy-target="npmCode">Copy</button>
+            </div>
+            <pre><code id="npmCode">npm install bootstrap@5.3.3</code></pre>
+          </div>
+
+          <div class="code-box">
+            <div class="code-box-header">
+              <span>yarn</span>
+              <button class="copy-btn" type="button" data-copy-target="yarnCode">Copy</button>
+            </div>
+            <pre><code id="yarnCode">yarn add bootstrap@5.3.3</code></pre>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Right Table of Contents -->
+    <aside class="bd-toc" aria-label="On this page">
+      <div class="toc-title">On this page</div>
+      <ul>
+        <li><a href="#my-bootstrap">Bootstrap ZIP Anda</a></li>
+        <li><a href="#compiled">Compiled CSS and JS</a></li>
+        <li><a href="#starter">Paket Lainnya</a></li>
+        <li><a href="#contents">Isi Paket ZIP</a></li>
+        <li><a href="#cdn">CDN via jsDelivr</a></li>
+        <li><a href="#packages">Package managers</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bd-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Bootstrap Download Mirror</strong>
+        <span>Siap di-host dan di-deploy langsung ke Vercel (<code>vercel.app</code>).</span>
+      </div>
+      <div class="footer-links">
+        <a href="downloads/bootstrap-5.3.3-dist.zip" download>Unduh ZIP Utama</a>
+        <a href="#cdn">CDN</a>
+        <a href="#top">Kembali ke atas</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="downloadToast" class="toast" role="status" aria-live="polite">
+    <span class="toast-dot"></span>
+    <span id="toastMessage">Mengunduh file...</span>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>
